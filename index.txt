@@ -1,1 +1,2 @@
 Bonjour git!
+Les commandes de base 
